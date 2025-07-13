@@ -44,22 +44,18 @@ Desenvolvido por: Elis Rodrigues e José Edson
 
 Complementando as funcionalidades do botão de "Importar dados" da aba de gerenciamento, foi definido que quando alunos novos são adicionados ao banco de dados eles também recebem um e-mail de definição de senha, para que sejam cadastrados no sistema e possam acessá-lo.
 
-## Responder formulário
+## Responder formulário; Visualização de formulários para responder
+Desenvolvido por: Luca Heringer
 
-## Gerar relatório do administrador
+## Gerar relatório do administrador; Visualização de resultados dos formulários
+Desenvolvido por: Daniel Lincoln 
+
+## Criar formulário de avaliação; Visualização dos templates criados
+Desenvolvido por: Isabela Souza
+
+## Sistema de login; Sistema de definição de senha
+Desenvolvido por: Elis Rodrigues
 
 ## Criar template do formulário
-
-## Criar formulário de avaliação
-
-## Sistema de login
-
-## Sistema de definição de senha 
-
-## Visualização de formulários para responder
-
-## Visualização de resultados dos formulários
-
-## Visualização dos templates criados
 
 ## Edição e deleção de templates
