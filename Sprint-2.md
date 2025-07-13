@@ -63,6 +63,8 @@ Desenvolvido por: Isabela Souza
 ## Sistema de login; Sistema de definição de senha
 Desenvolvido por: Elis Rodrigues
 
+Ambas as features foram desenvolvidas utilizando a gem Devise para autenticação. Os usuários já cadastrados no sistema recebem um e-mail solicitando a definição de senha com um link que contém um token único. Ao acessar o link, o token é validado para autorizar a definição da senha, que é então registrada no banco de dados. Todo usuário cadastrado que já definiu sua senha pode fazer login no sistema por meio do e-mail ou matrícula e da senha registrada.
+
 ## Criar template do formulário
 
 ## Edição e deleção de templates
