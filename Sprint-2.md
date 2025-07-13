@@ -1,4 +1,3 @@
-# Sprint 2
 A 2ª Sprint do projeto ocorreu de 29 de Junho a 13 de Julho, e teve como foco a implementação das 13 features obrigatórias do projeto.
 Suas especificações e os integrantes responsáveis por elas foram definidas de acordo com o seguinte:
 
