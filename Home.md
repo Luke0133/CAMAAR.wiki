@@ -18,4 +18,4 @@ José Edson Martins Bezerra da Silva - 231003380
 Luca Heringer Megiorin - 231003390
 
 ## Descrição do projeto
-O CAMAAR é
+O CAMAAR é um sistema de avaliação de atividades acadêmicas desenvolvido para alunos e professores da UnB. Os usuários podem responder formulários avaliando as atividades das quais participaram; os administradores do sistema podem gerenciar os formulários criados e suas respostas, bem como criar ou atualizar a base de dados do sistema com dados importados do SIGAA.
