@@ -1,3 +1,10 @@
+# Desenvolvimento e testes
+
+Esta etapa do projeto foi realizada utilizando-se das práticas de BDD e TDD (Behavior e Test-Driven Development) para garantir que todas as funcionalidades sigam suas especificações corretamente e possam ser verificadas de maneira rápida e prática mesmo ao serem implementadas em conjunto a outras.
+Tais práticas foram realizadas, respectivamente, pelo uso das ferramentas "Cucumber" e "Capybara" para descrever e verificar o comportamento do programa por meio de suas especificações, armazenadas na pasta "features"; e da ferramenta "RSpec" para testar o funcionamento interno da aplicação, com seus arquivos de teste e de exemplo salvos na pasta "spec", garantindo, assim, que o programa funcione de maneira esperada e correta.
+
+# Funcionalidades
+
 A 2ª Sprint do projeto ocorreu de 29 de Junho a 13 de Julho, e teve como foco a implementação das 13 features obrigatórias do projeto.
 Suas especificações e os integrantes responsáveis por elas foram definidas de acordo com o seguinte:
 
