@@ -6,7 +6,7 @@ Professora: Genaína Nunes Rodrigues
 
 # Wiki da Aplicação CAMAAR
 
-#### Grupo
+## Integrantes do grupo
 Daniel Lincoln Lopes de Souza - 202042829
 
 Elis Rodrigues Borges - 231018875
@@ -16,3 +16,6 @@ Isabela Souza Sisnando De Araujo - 231018884
 José Edson Martins Bezerra da Silva - 231003380
 
 Luca Heringer Megiorin - 231003390
+
+## Descrição do projeto
+O CAMAAR é
