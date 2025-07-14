@@ -19,3 +19,22 @@ Luca Heringer Megiorin - 231003390
 
 ## Descrição do projeto
 O CAMAAR é um sistema de avaliação de atividades acadêmicas desenvolvido para alunos e professores da UnB. Os usuários podem responder formulários avaliando as atividades das quais participaram; os administradores do sistema podem gerenciar os formulários criados e suas respostas, bem como criar ou atualizar a base de dados do sistema com dados importados do SIGAA.
+
+## Instruções de execução
+Para acessar o CAMAAR, é necessário ter Ruby (versão 3.4.4) e Rails (versão 8.0.2) instalados no seu computador. O sistema não é compatível com Windows nativamente, então caso esteja utilizando um computador com Windows, é recomendado o uso do WSL (Windows Subsystem for Linux) para rodar a aplicação em um ambiente Linux. Tendo essas condições satisfeitas, clone o repositório e, no diretório raiz do projeto, execute os seguintes comandos:
+
+1. ```bundle install```, para instalar as dependências do projeto
+2. ```rails db:create```, para criar o banco de dados
+3. ```rails db:migrate```, para configurar o banco de dados
+
+### Para popular o banco de dados com os dados de exemplo
+[josé me ajuda aqui]
+
+### Para executar os testes
+1. ```rspec``` para rodar os testes localizados na pasta **spec**
+2. ```cucumber``` para rodar os testes localizados na pasta **features**
+
+Também é possível executar ```cucumber features/nome_do_arquivo.feature``` ou ```rspec spec/features/nome_do_arquivo.rb``` para rodar um arquivo de teste específico.
+
+### Para inicializar a aplicação
+Execute o comando ```rails server``` e acesse o link fornecido ao final da mensagem de resposta do terminal.
