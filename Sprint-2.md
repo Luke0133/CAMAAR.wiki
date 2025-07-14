@@ -51,17 +51,6 @@ Desenvolvido por: Elis Rodrigues e José Edson
 
 Complementando as funcionalidades do botão de "Importar dados" da aba de gerenciamento, foi definido que quando alunos novos são adicionados ao banco de dados eles também recebem um e-mail de definição de senha, para que sejam cadastrados no sistema e possam acessá-lo.
 
-## Responder formulário; Visualização de formulários para responder
-Desenvolvido por: Luca Heringer
-
-## Gerar relatório do administrador; Visualização de resultados dos formulários
-Desenvolvido por: Daniel Lincoln 
-
-## Visualização dos templates criados; Criar formulário de avaliação
-Desenvolvido por: Isabela Souza
-
-Sendo a criação de formulários dependente da visualização dos templates, foi inicialmente criada a view da página de templates criados, como também todos os requisitos para acessá-la a partir do botão "Enviar Formulários" da página de gerenciamento. Nesta página de envio de formulários, é possível visualizar os templates já criados e escolher um para ser ligado a uma turma existente no sistema, de forma a criar um formulário que poderá ser respondido pelos alunos daquela turma.
-
 ## Sistema de login; Sistema de definição de senha
 Desenvolvido por: Elis Rodrigues
 
@@ -70,3 +59,16 @@ Ambas as features foram desenvolvidas utilizando a gem Devise para autenticaçã
 ## Criar template do formulário
 
 ## Edição e deleção de templates
+
+## Visualização dos templates criados; Criar formulário de avaliação
+Desenvolvido por: Isabela Souza
+
+Sendo a criação de formulários dependente da visualização dos templates, foi inicialmente criada a view da página de templates criados, como também todos os requisitos para acessá-la a partir do botão "Enviar Formulários" da página de gerenciamento. Nesta página de envio de formulários, é possível visualizar os templates já criados e escolher um para ser ligado a uma turma existente no sistema, de forma a criar um formulário que poderá ser respondido pelos alunos daquela turma.
+
+## Visualização de formulários para responder; Responder formulário
+Desenvolvido por: Luca Heringer
+
+Como a feature de responder um formulário depende da visualização deles, primeiramente foi desenvolvida a tela de "Avaliações" do CAMAAR, disponível para todo usuário logado e que apresenta para todos os alunos os formulários abertos para as turmas em que eles estão participando. Dessa forma, é utilizado o banco de dados do sistema para definir quais formulários estarão disponíveis para cada aluno e quais serão as perguntas, para então permitir que eles sejam respondidos, com as respostas enviadas sendo salvas anonimamente.
+
+## Gerar relatório do administrador; Visualização de resultados dos formulários
+Desenvolvido por: Daniel Lincoln 
