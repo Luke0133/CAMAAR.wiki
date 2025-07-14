@@ -40,3 +40,10 @@ Execute o comando ```rails server``` e acesse o link fornecido ao final da mensa
 1. Execute ```rails db:seed```, para ser criado um usuário inicial com propriedades de administrador
 2. Inicie a aplicação e utilize o e-mail "admin@teste.com" com a senha "1234" para fazer login e acessar a aba de Gerenciamento
 3. Clique no botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures``` (isso adicionará 3 turmas com 10 alunos cada)
+4. Utilize os botões da tela de Gerenciamento para criar exemplos de template e formulário para as turmas
+
+### Para acessar o CAMAAR como um aluno
+1. Após realizar a importação de dados por meio da tela de Gerenciamento, utilize o ícone superior direito para sair da conta
+2. Vá para a pasta ```log```, onde haverá o arquivo ```emails_enviados.log```, com os números de matrícula dos alunos adicionados e os tokens e URLs usados para realizar a definição de senha deles (os quais seriam enviados por e-mail)
+3. Acesse alguma das URLs para ir à página de definição de senha
+4. Após definir uma senha para a conta de aluno, o site será redirecionado para a tela de Avaliações, onde estarão disponíveis todos os formulários ativos para as turmas do aluno
