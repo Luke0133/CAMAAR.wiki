@@ -75,6 +75,8 @@ Sendo a criação de formulários dependente da visualização dos templates, fo
 Desenvolvido por: Luca Heringer
 
 Como a feature de responder um formulário depende da visualização deles, primeiramente foi desenvolvida a tela de "Avaliações" do CAMAAR, disponível para todo usuário logado e que apresenta para todos os alunos os formulários abertos para as turmas em que eles estão participando. Dessa forma, é utilizado o banco de dados do sistema para definir quais formulários estarão disponíveis para cada aluno e quais serão as perguntas, para então permitir que eles sejam respondidos, com as respostas enviadas sendo salvas anonimamente e os formulários já respondidos não aparecendo novamente para visualização.
+- Testes do rspec funcionando para essa feature na branch da sprint2 (arquivo avaliacoes_controller_spec.rb)
+- Testes BDD não implementados
 
 ## Gerar relatório do administrador; Visualização de resultados dos formulários
 Desenvolvido por: Daniel Lincoln 
