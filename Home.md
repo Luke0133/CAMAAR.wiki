@@ -37,6 +37,6 @@ Também é possível executar ```cucumber features/nome_do_arquivo.feature``` ou
 Execute o comando ```rails server``` e acesse o link fornecido ao final da mensagem de resposta. Para interromper a conexão com o servidor, digite Ctrl-C no terminal.
 
 ### Para popular o banco de dados com os dados de exemplo
-1. ```rails db:seed```, para ser criado um usuário inicial com propriedades de administrador
-2. Executar o programa e utilizar o e-mail "admin@teste.com" com a senha "1234" para realizar login e acessar a aba de Gerenciamento
-3. Utilizar botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures``` (isso adicionará 3 turmas com 10 alunos cada)
+1. Execute ```rails db:seed```, para ser criado um usuário inicial com propriedades de administrador
+2. Inicie a aplicação e utilize o e-mail "admin@teste.com" com a senha "1234" para fazer login e acessar a aba de Gerenciamento
+3. Clique no botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures``` (isso adicionará 3 turmas com 10 alunos cada)
