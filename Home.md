@@ -28,7 +28,10 @@ Para acessar o CAMAAR, é necessário ter Ruby (versão 3.4.4) e Rails (versão 
 3. ```rails db:migrate```, para configurar o banco de dados
 
 ### Para popular o banco de dados com os dados de exemplo
-[josé me ajuda aqui]
+1. ```rails db:seed```, para ser criado um usuário inicial com propriedades de administrador
+2. Executar o programa e utilizar o e-mail "admin@teste.com" com a senha "1234" para realizar login e acessar a aba de Gerenciamento
+3. Utilizar botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures```, que adicionará 3 turmas com 10 alunos cada
+4. Usar outros botões para criar templates e formulários 
 
 ### Para executar os testes
 1. ```rspec``` para rodar os testes localizados na pasta **spec**
