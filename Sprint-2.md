@@ -57,8 +57,14 @@ Desenvolvido por: Elis Rodrigues
 Ambas as features foram desenvolvidas utilizando a gem Devise para autenticação. Os usuários já cadastrados no sistema recebem um e-mail solicitando a definição de senha com um link que contém um token único. Ao acessar o link, o token é validado para autorizar a definição da senha, que é então registrada no banco de dados. Todo usuário cadastrado que já definiu sua senha pode fazer login no sistema por meio do e-mail ou matrícula e da senha registrada.
 
 ## Criar template do formulário
+Desenvolvido por: Daniel Lincoln
+
+A criação de templates de formulários foi implementada por meio de um formulário dinâmico acessível na página "/templates". Nessa interface, o administrador pode adicionar perguntas do tipo "botões de opção" (com alternativas personalizáveis) ou "texto livre". Para que o template seja considerado válido, é necessário conter pelo menos uma pergunta preenchida. O sistema inclui validações que impedem o salvamento de modelos incompletos e fornece mensagens claras de feedback para orientar o usuário durante o preenchimento.
 
 ## Edição e deleção de templates
+Desenvolvido por: Daniel Lincoln
+
+A edição e deleção de templates também são realizadas pela mesma interface. Durante a edição, o sistema remove todas as perguntas anteriores do template e recria as novas com base nas alterações feitas, garantindo consistência nos dados. O formulário de edição é carregado com os dados atuais do template, facilitando o processo de modificação. Já a exclusão remove permanentemente o template e suas perguntas do banco de dados, sendo acompanhada por mensagens de confirmação e sucesso, assegurando uma experiência segura e transparente para o administrador.
 
 ## Visualização dos templates criados; Criar formulário de avaliação
 Desenvolvido por: Isabela Souza
@@ -72,3 +78,5 @@ Como a feature de responder um formulário depende da visualização deles, prim
 
 ## Gerar relatório do administrador; Visualização de resultados dos formulários
 Desenvolvido por: Daniel Lincoln 
+
+A funcionalidade de visualização e geração de relatórios foi implementada na página "/admin/resultados", onde são listados todos os formulários válidos. O administrador pode verificar quais já foram respondidos e realizar o download dos dados em formato CSV. O arquivo é gerado automaticamente com as respostas organizadas e nomeado de forma padronizada. Caso o formulário não possua respostas, uma mensagem de alerta é exibida e o download é bloqueado. Também há um aviso caso existam formulários inválidos no sistema. Essa funcionalidade facilita a análise e o armazenamento externo dos resultados.
