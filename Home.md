@@ -27,12 +27,6 @@ Para acessar o CAMAAR, é necessário ter Ruby (versão 3.4.4) e Rails (versão 
 2. ```rails db:create```, para criar o banco de dados
 3. ```rails db:migrate```, para configurar o banco de dados
 
-### Para popular o banco de dados com os dados de exemplo
-1. ```rails db:seed```, para ser criado um usuário inicial com propriedades de administrador
-2. Executar o programa e utilizar o e-mail "admin@teste.com" com a senha "1234" para realizar login e acessar a aba de Gerenciamento
-3. Utilizar botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures```, que adicionará 3 turmas com 10 alunos cada
-4. Usar outros botões para criar templates e formulários 
-
 ### Para executar os testes
 1. ```rspec``` para rodar os testes localizados na pasta **spec**
 2. ```cucumber``` para rodar os testes localizados na pasta **features**
@@ -40,4 +34,9 @@ Para acessar o CAMAAR, é necessário ter Ruby (versão 3.4.4) e Rails (versão 
 Também é possível executar ```cucumber features/nome_do_arquivo.feature``` ou ```rspec spec/features/nome_do_arquivo.rb``` para rodar um arquivo de teste específico.
 
 ### Para inicializar a aplicação
-Execute o comando ```rails server``` e acesse o link fornecido ao final da mensagem de resposta do terminal.
+Execute o comando ```rails server``` e acesse o link fornecido ao final da mensagem de resposta. Para interromper a conexão com o servidor, digite Ctrl-C no terminal.
+
+### Para popular o banco de dados com os dados de exemplo
+1. ```rails db:seed```, para ser criado um usuário inicial com propriedades de administrador
+2. Executar o programa e utilizar o e-mail "admin@teste.com" com a senha "1234" para realizar login e acessar a aba de Gerenciamento
+3. Utilizar botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures``` (isso adicionará 3 turmas com 10 alunos cada)
