@@ -57,8 +57,10 @@ Desenvolvido por: Luca Heringer
 ## Gerar relatório do administrador; Visualização de resultados dos formulários
 Desenvolvido por: Daniel Lincoln 
 
-## Criar formulário de avaliação; Visualização dos templates criados
+## Visualização dos templates criados; Criar formulário de avaliação
 Desenvolvido por: Isabela Souza
+
+Sendo a criação de formulários dependente da visualização dos templates, foi inicialmente criada a view da página de templates criados, como também todos os requisitos para acessá-la a partir do botão "Enviar Formulários" da página de gerenciamento. Nesta página de envio de formulários, é possível visualizar os templates já criados e escolher um para ser ligado a uma turma existente no sistema, de forma a criar um formulário que poderá ser respondido pelos alunos daquela turma.
 
 ## Sistema de login; Sistema de definição de senha
 Desenvolvido por: Elis Rodrigues
