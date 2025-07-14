@@ -1,7 +1,10 @@
 # Desenvolvimento e testes
 
-Esta etapa do projeto foi realizada utilizando-se das práticas de BDD e TDD (Behavior e Test-Driven Development) para garantir que todas as funcionalidades sigam suas especificações corretamente e possam ser verificadas de maneira rápida e prática mesmo ao serem implementadas em conjunto a outras.
+Esta etapa do projeto foi realizada utilizando-se das práticas de BDD (Behavior-Driven Design) e TDD (Test-Driven Development) para garantir que todas as funcionalidades sigam suas especificações corretamente e possam ser verificadas de maneira rápida e prática mesmo ao serem implementadas em conjunto a outras.
+
 Tais práticas foram realizadas, respectivamente, pelo uso das ferramentas "Cucumber" e "Capybara" para descrever e verificar o comportamento do programa por meio de suas especificações, armazenadas na pasta "features"; e da ferramenta "RSpec" para testar o funcionamento interno da aplicação, com seus arquivos de teste e de exemplo salvos na pasta "spec", garantindo, assim, que o programa funcione de maneira esperada e correta.
+
+Cada funcionalidade foi implementada separadamente em uma branch própria (seguindo a convenção de nome "feature/nome-da-feature"), e, uma vez concluídas, todas foram integradas na branch "sprint2". **Todos os testes implementados para cada feature passam em suas respectivas branches de origem**, mas nem todos passam na branch da sprint devido a conflitos.
 
 # Funcionalidades
 
