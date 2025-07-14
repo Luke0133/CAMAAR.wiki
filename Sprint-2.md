@@ -49,7 +49,7 @@ Formato de ".json" válido para importação de dados do SIGAA:
 ## Cadastrar usuários do sistema
 Desenvolvido por: Elis Rodrigues e José Edson
 
-Complementando as funcionalidades do botão de "Importar dados" da aba de gerenciamento, foi definido que quando alunos novos são adicionados ao banco de dados eles também recebem um e-mail de definição de senha, para que sejam cadastrados no sistema e possam acessá-lo.
+Complementando as funcionalidades do botão de "Importar dados" da aba de gerenciamento, foi definido que quando alunos novos são adicionados ao banco de dados eles também recebem um e-mail de definição de senha, para que sejam cadastrados no sistema e possam acessá-lo. Sendo que esses e-mails não estão sendo verdadeiramente enviados, apenas sendo salvos como logs na pasta "CAMAAR/log/emails_enviados.logs".
 
 ## Sistema de login; Sistema de definição de senha
 Desenvolvido por: Elis Rodrigues
