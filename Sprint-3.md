@@ -1,0 +1,3 @@
+Esta etapa do projeto teve como foco a refatoração e documentação do código...
+
+# Otimizações
