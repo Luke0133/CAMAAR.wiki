@@ -51,6 +51,13 @@ Desenvolvido por: Daniel Lincoln
 ## Visualização dos templates criados; Criar formulário de avaliação
 Desenvolvido por: Isabela Souza
 
+Essas features envolvem a parte do administrador do sistema, permitindo visualizar os templates válidos e criar formulários de avaliação com base neles. Após tornar os testes (RSpec e BDD) funcionais, foi feito o teste do ABC score, no qual a complexidade por método da controladora ```formularios_controller.rb```era 23.5. Para reduzir essa complexidade, foi criado o método auxiliar ```criar_formularios_para_materias(template)```, que permitiu separar responsabilidades do método ```create```, reduzindo sua complexidade para 5.7.
+
+Em relação à controladora ```templates_controller.rb```, os métodos já estavam bem segmentados, com uma complexidade média de 6.7, não sendo necessária nenhuma refatoração estrutural.
+
+Após isso, foi feita a refatoração quanto à cobertura dos testes, garantindo cobertura superior a 90%. Também foi realizada a documentação dos métodos com RDoc, conforme o padrão estabelecido pela equipe.
+
+
 ## Visualização de formulários para responder; Responder formulário
 Desenvolvido por: Luca Heringer
 
