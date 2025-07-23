@@ -42,6 +42,9 @@ Desenvolvido por: Elis Rodrigues e José Edson
 ## Sistema de login; Sistema de definição de senha
 Desenvolvido por: Elis Rodrigues
 
+As funcionalidades do login e da definição de senha foram mantidas de acordo com a descrição da Sprint 2. Foram feitas correções nos testes Cucumber e RSpec para integrá-los ao restante dos testes do projeto, e todos os testes agora estão funcionais. Quanto ao ABC Score: o método ```SessionsController#create``` possuia um score de **32.5**, mas após a criação dos métodos auxiliares ```successful_login``` e ```failed_login```, todos os métodos da SessionsController ficaram com o score abaixo de 20; já o método ```PasswordsController#update``` possuia um score de **40.7**, mas após a criação dos métodos auxiliares ```successful_password_update``` e ```failed_password_update```, todos os métodos da PasswordsController ficaram com o score abaixo de 20.
+
+
 ## Criar template do formulário
 Desenvolvido por: Daniel Lincoln
 
