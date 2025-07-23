@@ -69,7 +69,12 @@ Essas features envolvem a parte do usuário (seja aluno, seja professor), que po
 Após isso, foi-se feita a [refatoração quanto à cobertura dos testes](https://github.com/Luke0133/CAMAAR/wiki/Sprint-3#refatora%C3%A7%C3%A3o-de-cobertura-dos-testes-rspec) que, no caso dessa feature, já continham a cobertura de 100% depois da refatoração ABC, então nenhum teste quanto a essa feature foi alterado.
 
 ## Gerar relatório do administrador; Visualização de resultados dos formulários
-Desenvolvido por: Daniel Lincoln 
+Desenvolvido por: Daniel Lincoln
+
+## Sistema de redefinição de senha
+Desenvolvido por: Elis Rodrigues
+
+A feature extra de redefinição de senha foi implementada durante essa sprint, bem como os testes Cucumber e RSpec relativos a ela, utilizando a configuração do Devise que já havia sido feita anteriormente para o sistema de definição de senha. Foi criado um botão "Redefinir Senha" no menu pop-up lateral do usuário. Ao clicar nesse botão, será enviado um e-mail para o usuário contendo um link personalizado com um token que pode ser utilizado para redefinir a senha. Como esse botão está presente em várias views, tanto do usuário quanto do administrador do sistema, foi preciso implementar os métodos necessários para essa funcionalidade em duas controllers diferentes: ```AvaliacoesController``` (para a view do usuário) e ```GerenciamentoController``` (para as views do admin). O código adicionado às duas é idêntico. Quanto ao ABC Score, o método ```enviar_email_redefinicao``` possuia um score de **20.8**, mas após a criação do método auxiliar ```gerar_url_redefinicao```, todos os métodos ficaram com o score abaixo de 20.
 
 # Refatoração de cobertura dos testes RSpec
 Com as features refatoradas, a equipe verificou a cobertura dos testes com a gema simplecov. Como já havia uma certa refatoração, muitos testes também já estavam com uma cobertura boa, como pode ser visto na tabela abaixo:
