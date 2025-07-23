@@ -21,7 +21,7 @@ Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a
 | Controllers                 | Antes | Depois | Após Feature Bônus |
 |-----------------------------|-------|--------|--------------------|
 | application_controller.rb   | 2.8   | 2.8    |                    |
-| [avaliacoes_controller.rb](#visualizacao-de-formularios-para-responder;-responder-formulario)    | 20.8  | 10.6   |                    |
+| [avaliacoes_controller.rb](https://github.com/Luke0133/CAMAAR/wiki/Sprint-3#visualiza%C3%A7%C3%A3o-de-formul%C3%A1rios-para-responder-responder-formul%C3%A1rio)    | 20.8  | 10.6   |                    |
 | formularios_controller.rb   | 23.5  | 5.7    |                    |
 | gerenciamento_controller.rb | 18.7  | 7.4    |                    |
 | home_controller.rb          | 25.2  | 18.3   |                    |
