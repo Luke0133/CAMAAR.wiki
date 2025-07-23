@@ -50,6 +50,15 @@ Desenvolvido por: Daniel Lincoln
 
 ## Visualização dos templates criados; Criar formulário de avaliação
 Desenvolvido por: Isabela Souza
+Essas features envolvem a parte do administrador do sistema, permitindo visualizar os templates válidos e criar formulários de avaliação com base neles.
+
+Na feature de visualização de templates, os testes RSpec inicialmente apresentavam alta complexidade no bloco it "atribui apenas os templates válidos" com ABC score de 23.3. Esse teste foi refatorado em dois blocos menores: atribui os templates válidos corretamente (12.3) e não inclui templates inválidos nos templates válidos (14.1), além de melhorias no uso de let! e divisão de contexts. Após a refatoração, a complexidade dos blocos se manteve abaixo de 15, e a lógica tornou-se mais clara e segmentada.
+
+Na controller templates_controller.rb, os métodos relacionados à feature (index) já apresentavam boa estrutura e complexidade média de 6.7, não exigindo refatorações.
+
+Na feature de criação de formulários, a controladora formularios_controller.rb apresentava o método create com complexidade de 54.8 no início. Após a refatoração, ele foi dividido em métodos auxiliares (carregar_dados_formulario, criar_formularios_para_materias, criar_formulario_para_materia, construir_formulario), reduzindo a complexidade para 19.2 no método principal e distribuindo melhor a lógica.
+
+Além disso, foram implementados testes RSpec e BDD para essas features, com cobertura superior a 90% segundo o SimpleCov. A documentação com RDoc também foi aplicada nos métodos da controller, conforme o padrão da equipe.
 
 ## Visualização de formulários para responder; Responder formulário
 Desenvolvido por: Luca Heringer
