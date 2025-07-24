@@ -72,17 +72,26 @@ Em relação à controladora ```templates_controller.rb```, a complexidade médi
 Após isso, foi feita a refatoração quanto à cobertura dos testes, garantindo cobertura superior a 90%. Também foi realizada a documentação dos métodos com RDoc, conforme o padrão estabelecido pela equipe.
 
 
-## Visualização de formulários para responder; Responder formulário
+## Visualização de formulários para responder; Responder formulário; 
 Desenvolvido por: Luca Heringer
 
 Essas features envolvem a parte do usuário (seja aluno, seja professor), que pode ver formulários enviados para ele e respondê-los. Após tornar os testes (RSpec e BDD) funcionais, foi feito o teste do ABC score, no qual a complexidade por método da controladora ```avaliacoes_controller.rb``` era **20.8**. A fim de reduzir um pouco essa complexidade, foram retiradas algumas partes dos métodos originais ```index()``` e ```enviar_respostas()```, criando os métodos ```salvar_respostas(perguntas, respostas_params)```, ```buscar_formularios_validos(turmas_ids, respondidos_ids)``` e ```respostas_completas?(perguntas, respostas_params)```. Com as funcionalidades separadas, os métodos tiveram a sua complexidade reduzida para **10.6**.
 
 Após isso, foi-se feita a [refatoração quanto à cobertura dos testes](https://github.com/Luke0133/CAMAAR/wiki/Sprint-3#refatora%C3%A7%C3%A3o-de-cobertura-dos-testes-rspec) que, no caso dessa feature, já continham a cobertura de 100% depois da refatoração ABC, então nenhum teste quanto a essa feature foi alterado.
 
+## Visualização e Criação de formulários para docentes/discentes
+Desenvolvido por: Luca Heringer
+
+Esta feature extra tinha como o propósito conseguir separar formulários entre os alunos e os professores. Para isso, foi necessário modificar os arquivos relativos às features de criar formulários (```formularios_controller.rb```) e de visualizar e responder formulários (```avaliacoes_controller.rb```). Neste caso, apenas foi necessário alterar a view e controller da criação de formulários para conter 3 botões para selecionar se seria enviado para todos, apenas alunos ou apenas professores. A partir disso, a controladora dos formulários iria indicar na nova coluna dos formulários (```:destino```, o que implicou na alteração da estrutura de banco de dados e da factory de formulários) o valor 1 para alunos, 2 para professores ou 3 para todos. Quanto à parte do usuário de ver apenas aquilo referente ao seu cargo, alterou-se a função que pegava formulários válidos não respondidos para pegar apenas aqueles cujo destino era 3 (todos) ou o número do seu cargo (2, para professores, ou 1, para alunos). Foi-se criado um teste BDD para essa feature, testando apenas os casos comuns de criação de formulário (para aluno, professor ou todos, neste caso, já abrangido no BDD de criar formulários) e alguns testes rspec das controladoras foram adicionados para abranger tais casos.
+
+Com tudo funcional, foi-se feita a checagem ABC da complexidade por métodos
+
+
+
 ## Gerar relatório do administrador; Visualização de resultados dos formulários; Filtro de resultados por professor quando um admin professor está logado
 Desenvolvido por: Daniel Lincoln
 
-Após a implementação correta das features de visualização de resultados e geração de relatórios, assegurada pela execução com sucesso dos testes implementados, foi constatado que a complexidade da controladora era de **7.7** por método, tornando assim a refatoração desnecessária. Um método para geração de arquivo csv, presente na model ```formulario.rb```, possuía complexidade de **17**, o que não tornava obrigatória sua refatoração; mas dividindo sua lógica em arquivos adicionais ```formulario_csv_exporter.rb``` e ```resposta_csv_presenter.rb```, a complexidade final por método foi reduzida para **2.2**, **6.5** e **2.6**, respectivamente. A implementação da feature de filtro de resultados para um professor que seja admin se deu por meio de um botão criado na view, fazendo uso de javascript, o que não acrescentou complexidade na controller ou em qualquer model.
+Após a implementação correta das features de visualização de resultados e geração de relatórios, assegurada pela execução com sucesso dos testes implementados, foi constatado que a complexidade da controladora era de **7.7** por método, tornando assim a refatoração desnecessária. Um método para geração de arquivo csv, presente na model ```formulario.rb```, possuía complexidade de **17**, o que não tornava obrigatória sua refatoração; mas dividindo sua lógica em arquivos adicionais ```formulario_csv_exporter.rb``` e ```resposta_csv_presenter.rb```, a complexidade final por método foi reduzida para **2.2**, **6.5** e **2.6**, respectivamente. A implementação da feature extra de filtro de resultados para um professor que seja admin se deu por meio de um botão criado na view, fazendo uso de javascript, o que não acrescentou complexidade na controller ou em qualquer model.
 
 ## Sistema de redefinição de senha
 Desenvolvido por: Elis Rodrigues
