@@ -1,36 +1,37 @@
 Esta etapa do projeto teve como foco principal a refatoração e documentação do código. Como nem todos os testes estavam completos ou funcionais, a primeira parte dessa sprint consistiu em tornar os testes funcionais. Quando todos os testes estavam funcionais, iniciou-se a refatoração, checando a complexidade por método com o teste ABC e, posteriormente, checando a cobertura dos testes.
 
 # Refatoração de complexidade por método (ABC score)
-Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a complexidade por método em cada arquivo da aplicação (pasta app, apenas arquivos criados e editados pelo grupo), refatorando aquelas que estavam com complexidade por método >= 20. As complexidades por método antes e depois da refatoração podem ser vistas a seguir (as mudanças feitas serão explicadas nas sessões por feature:
+Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a complexidade por método em cada arquivo da aplicação (pasta app, apenas arquivos criados e editados pelo grupo), refatorando aquelas que estavam com complexidade por método >= 20. As complexidades por método antes e depois da refatoração podem ser vistas a seguir (onde contém ---- significa que ainda não existia tal arquivo):
 
 | Models                      | Antes | Depois | Após Feature Bônus |
 |-----------------------------|-------|--------|--------------------|
 | cargo.rb                    | N/A   | N/A    | N/A                |
 | formulario_respondido.rb    | N/A   | N/A    | N/A                |
-| formulario.rb               | 17    | 2.2    |                    |
+| formulario.rb               | 17    | 2.2    | 2.2                |
 | ligacao_pergunta.rb         | N/A   | N/A    | N/A                |
 | materia.rb                  | N/A   | N/A    | N/A                |
 | opcao.rb                    | N/A   | N/A    | N/A                |
 | participante.rb             | N/A   | N/A    | N/A                |
 | pergunta.rb                 | N/A   | N/A    | N/A                |
-| pessoa.rb                   | 5.9   | 4.5    |                    |
+| pessoa.rb                   | 5.9   | 4.5    | 4.5                |
 | resposta.rb                 | N/A   | N/A    | N/A                |
 | template.rb                 | N/A   | 10.2   | 10.2               |
 | turma.rb                    | N/A   | N/A    | N/A                |
 
 | Controllers                 | Antes | Depois | Após Feature Bônus |
 |-----------------------------|-------|--------|--------------------|
-| application_controller.rb   | 2.8   | 2.8    |                    |
-| avaliacoes_controller.rb    | 20.8  | 10.6   |                    |
-| formularios_controller.rb   | 23.5  | 5.7    |                    |
-| gerenciamento_controller.rb | 18.7  | 7.4    |                    |
-| home_controller.rb          | 25.2  | 18.3   |                    |
-| importador_sigaa.rb         | 26.3  | 10     |                    |
-| passwords_controller.rb     | 24.9  | 9.6    |                    |
-| resultados_controller.rb    | 7.7   | 7.6    |                    |
-| sessions_controller.rb      | 11    | 7      |                    |
-| templates_controller.rb     | 49.3  | 8.1    |                    |
-| template_form.rb            | N/A   | 8.7    |                    |
+| application_controller.rb   | 2.8   | 2.8    | 4.8                |
+| avaliacoes_controller.rb    | 20.8  | 10.6   | 11.1               |
+| formularios_controller.rb   | 23.5  | 5.7    | 7.6                |
+| gerenciamento_controller.rb | 18.7  | 7.4    | 8.5                |
+| home_controller.rb          | 25.2  | 18.3   | 18.3               |
+| importador_sigaa.rb         | 26.3  | 10     | 10.7               |
+| passwords_controller.rb     | 24.9  | 9.6    | 9.6                |
+| resultados_controller.rb    | 7.7   | 7.6    | 7.3                |
+| sessions_controller.rb      | 11    | 7      | 7                  |
+| templates_controller.rb     | 49.3  | 8.1    | 8.4                |
+| template_form.rb            | ----  | 8.7    | 8.7                |
+| base_admin_controller.rb    | ----  | ----   | N/A                |
 
 
 ## Importar dados do SIGAA; Atualizar base de dados com os dados do SIGAA
@@ -84,7 +85,7 @@ Desenvolvido por: Luca Heringer
 
 Esta feature extra tinha como o propósito conseguir separar formulários entre os alunos e os professores. Para isso, foi necessário modificar os arquivos relativos às features de criar formulários (```formularios_controller.rb```) e de visualizar e responder formulários (```avaliacoes_controller.rb```). Neste caso, apenas foi necessário alterar a view e controller da criação de formulários para conter 3 botões para selecionar se seria enviado para todos, apenas alunos ou apenas professores. A partir disso, a controladora dos formulários iria indicar na nova coluna dos formulários (```:destino```, o que implicou na alteração da estrutura de banco de dados e da factory de formulários) o valor 1 para alunos, 2 para professores ou 3 para todos. Quanto à parte do usuário de ver apenas aquilo referente ao seu cargo, alterou-se a função que pegava formulários válidos não respondidos para pegar apenas aqueles cujo destino era 3 (todos) ou o número do seu cargo (2, para professores, ou 1, para alunos). Foi-se criado um teste BDD para essa feature, testando apenas os casos comuns de criação de formulário (para aluno, professor ou todos, neste caso, já abrangido no BDD de criar formulários) e alguns testes rspec das controladoras foram adicionados para abranger tais casos.
 
-Com tudo funcional, foi-se feita a checagem ABC da complexidade por métodos
+Com tudo funcional, foi-se feita a checagem ABC da complexidade por métodos na controladora ```formularios_controller.rb``` aumentou para **7.6**, enquanto que a ```avaliacoes_controller.rb``` subiu para **11.1** (medidas feitas após a feature de redefinição de senha ser implementada), ambas sendo ainda pouco para haver necessidade de uma refatoração, então nada se foi feito.
 
 ## Gerar relatório do administrador; Visualização de resultados dos formulários
 Desenvolvido por: Daniel Lincoln
@@ -123,17 +124,17 @@ Com as features refatoradas, a equipe verificou a cobertura dos testes com a gem
 
 | Controllers                 | Antes    | Depois   | Após Feature Bônus |
 |-----------------------------|----------|----------|--------------------|
-| gerenciamento_controller.rb | 80.00 %  | 100.00 % | 100.00 %           |
-| formularios_controller.rb   | 90.91 %  | 100.00 % | 100.00 %           |
+| gerenciamento_controller.rb | 80.00 %  | 100.00 % | 97.44% -> 100.00 % |
+| formularios_controller.rb   | 90.91 %  | 100.00 % | 96.15% -> 100.00 % |
 | home_controller.rb          | 90.91 %  | 100.00 % | 100.00 %           |
 | template_form.rb            | 91.49 %  | 100.00 % | 100.00 %           |
-| application_controller.rb   | 92.31 %  | 100.00 % | 100.00 %           |
+| application_controller.rb   | 92.31 %  | 100.00 % | 84.62% -> 100.00 % |
 | templates_controller.rb     | 98.33 %  | 100.00 % | 100.00 %           |
 | importador_sigaa.rb         | 98.53 %  | 100.00 % | 100.00 %           |
 | resultados_controller.rb    | 100.00 % | 100.00 % | 100.00 %           |
 | passwords_controller.rb     | 100.00 % | 100.00 % | 100.00 %           |
 | sessions_controller.rb      | 100.00 % | 100.00 % | 100.00 %           |
-| avaliacoes_controller.rb    | 100.00 % | 100.00 % | 100.00 %           |
+| avaliacoes_controller.rb    | 100.00 % | 100.00 % | 98.0% -> 100.00 %  |
 
 
 Neste caso, apenas alguns testes das controladoras (incluindo a pasta services e forms) precisaram ser modificadas, cobrindo alguns casos de teste adicionais RSpec, sendo que, na maioria dos casos, envolviam apenas algum caso de erro que não tinha sido coberto anteriormente. Para o caso da controladora Home e Application, os testes ainda não haviam sido implementados e, por isso, nem todos os seus casos de teste eram cobertos.
