@@ -92,6 +92,8 @@ Desenvolvido por: Daniel Lincoln
 
 Após a implementação correta das features de visualização de resultados e geração de relatórios, assegurada pela execução com sucesso dos testes implementados, foi constatado que a complexidade da controladora era de **7.7** por método, tornando assim a refatoração desnecessária. Um método para geração de arquivo csv, presente na model ```formulario.rb```, possuía complexidade de **17**, o que não tornava obrigatória sua refatoração; mas dividindo sua lógica em arquivos adicionais ```formulario_csv_exporter.rb``` e ```resposta_csv_presenter.rb```, a complexidade final por método foi reduzida para **2.2**, **6.5** e **2.6**, respectivamente. A implementação da feature extra de filtro de resultados para um professor que seja admin se deu por meio de um botão criado na view, fazendo uso de javascript, o que não acrescentou complexidade na controller ou em qualquer model.
 
+A feature extra de gerenciar resultados por departamento foi levemente alterada, sendo que, no caso, o docente poderá filtrar por turma ministrada ao invés (mais útil para o professor).
+
 ## Filtro de resultados por professor quando um admin professor está logado
 Desenvolvido por: Daniel Lincoln
 
