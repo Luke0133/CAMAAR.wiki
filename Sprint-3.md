@@ -37,7 +37,9 @@ Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a
 Desenvolvido por: José Edson
 
 Seguindo as implementações da sprint 2, ambas funcionalidades continuaram sendo executadas pelo botão de importar dados da área de gerenciamento do administrador, sendo que os testes RSpec e Cucumber relacionados a ele foram corrigidos para verificar corretamente suas interações com outras funcionalidades da aplicação, como o login do admin e envio de e-mail. 
+
 Para a otimização do serviço ```importador_sigaa.rb```, principal arquivo de processamento dos dados importados, que tinha um ABC Score de **26.3** e possuía apenas a classe ```ImportadorSigaa```, com 4 métodos para a importação de cada objeto presente no JSON e o método ```processar``` para fazer a chamada dos outros, foi feita a separação dessa classe em outras 6: ```TurmaInfo```, uma classe auxiliar para facilitar o acesso aos dados de uma turma; ```ImportadorBase```, outra classe auxiliar, que serve de superclasse para os importadores de objeto, armazena seus dados e possui métodos usados em comum; ```ImportadorMateria```, ```ImportadorProfessor```, ```ImportadorTurma``` e ```ImportadorAlunos```, que possuem, cada uma, um método ```processar```, chamados por instâncias definidas na classe principal ```ImportadorSigaa```. Após essas mudanças, o ABC Score do arquivo passou a ser **10.1**, e como houve a definição de novos métodos, foi feito o arquivo ```importadores_spec.rb``` com os testes RSpec de cada método criado.
+
 Outro arquivo relacionado às funcionalidades de importação é o ```gerenciamento_controller.rb```, que tinha um ABC Score de **18.7** e foi otimizado para um valor de **7.4**. Além de outros métodos relacionados à tela de gerenciamento, essa controller possui aqueles de importação do arquivo, sendo responsável pela verificação inicial dele e a chamada da classe importadora.
 
 ## Cadastrar usuários do sistema
