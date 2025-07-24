@@ -45,7 +45,7 @@ Execute o comando ```rails server``` e acesse o link fornecido ao final da mensa
 1. Clique no botão "Importar dados" para fazer a importação do arquivo ```class_members_edit.json``` da pasta ```spec/fixtures``` (isso adicionará 3 turmas com 10 alunos cada)
 1. Utilize os botões da tela de Gerenciamento para criar exemplos de template e formulário para as turmas
 
-**OBS.:** Caso desejado, há como descomentar partes do arquivo ```seed.rb``` para popular com template e formulário inválidos (checar casos de dados inválidos) ou usar usuários sem a necessidade de importa dados. 
+**OBS.:** Caso desejado, há como descomentar partes do arquivo ```seeds.rb``` para popular com template e formulário inválidos (checar casos de dados inválidos) ou usar usuários sem a necessidade de importa dados. 
 
 **OBS2.:** Por decisão de projeto e para facilitar a verificação da feature bônus de visualizar respostas por matéria, decidiu-se que todo professor (cargo = 2) também tem cargo de admin (cargo = 1). Dessa forma, todo professor pode receber formulários (o que é necessário para a feature bônus de formulários separados para docentes e discentes) e quanto a ver respostas.
 
