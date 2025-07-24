@@ -6,6 +6,7 @@ Professora: Genaína Nunes Rodrigues
 
 # Wiki da Aplicação CAMAAR
 _Atualizada para Sprint 3_
+_Documentação presente [aqui](https://github.com/Luke0133/CAMAAR/tree/Sprint3/doc)_
 
 ## Integrantes do grupo
 Daniel Lincoln Lopes de Souza - 202042829
