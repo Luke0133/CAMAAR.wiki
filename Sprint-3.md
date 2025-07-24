@@ -1,4 +1,4 @@
-Esta etapa do projeto teve como foco principal a refatoração e documentação do código. Como nem todos os testes estavam completos ou funcionais, a primeira parte dessa sprint consistiu em tornar os testes funcionais. Quando todos os testes estavam funcionais, iniciou-se a refatoração, checando a complexidade por método com o teste ABC e, posteriormente, checando a cobertura dos testes.
+Esta etapa do projeto teve como foco principal a refatoração e documentação do código. Como nem todos os testes estavam completos ou funcionais, a primeira parte dessa sprint consistiu em tornar os testes funcionais. Quando todos os testes estavam funcionais, iniciou-se a refatoração, checando a complexidade por método com o teste ABC e, posteriormente, checando a cobertura dos testes. Vale lembrar que a [página inicial da wiki](https://github.com/Luke0133/CAMAAR/wiki) contém instruções de uso. A documentação dos métodos está na pasta ```doc``` (ou basta rodar o comando ```rdoc```).
 
 # Refatoração de complexidade por método (ABC score)
 Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a complexidade por método em cada arquivo da aplicação (pasta app, apenas arquivos criados e editados pelo grupo), refatorando aquelas que estavam com complexidade por método >= 20. As complexidades por método antes e depois da refatoração podem ser vistas a seguir (onde contém ---- significa que ainda não existia tal arquivo):
@@ -137,6 +137,8 @@ Com as features refatoradas, a equipe verificou a cobertura dos testes com a gem
 | avaliacoes_controller.rb    | 100.00 % | 100.00 % | 98.0% -> 100.00 %  |
 
 
-Neste caso, apenas alguns testes das controladoras (incluindo a pasta services e forms) precisaram ser modificadas, cobrindo alguns casos de teste adicionais RSpec, sendo que, na maioria dos casos, envolviam apenas algum caso de erro que não tinha sido coberto anteriormente. Para o caso da controladora Home e Application, os testes ainda não haviam sido implementados e, por isso, nem todos os seus casos de teste eram cobertos.
+Neste caso, apenas alguns testes das controladoras (incluindo a pasta services e forms) precisaram ser modificadas, cobrindo alguns casos de teste adicionais RSpec, sendo que, na maioria dos casos, envolviam apenas algum caso de erro que não tinha sido coberto anteriormente. Para o caso da controladora Home e Application, os testes ainda não haviam sido implementados e, por isso, nem todos os seus casos de teste eram cobertos. Alguns casos novos surgiram após a adição de features novas, o que foi necessário adicionar casos de cobertura (foco para cobertura maior no RSpec, mas os testes BDD também contém alguns casos comuns e mais prováveis de acontecer).
 
-Com isso, todas as features foram implementadas e refatoradas devidamente
+Com isso, todas as features foram implementadas e refatoradas devidamente. Antes de finalizar, foi-se adicionada, além da checagem de login, a checagem de cargo, bloqueando usuários de acessar domínios contendo "admin" e admins de acessarem domínios contendo "user" (por isso a adição da controladora ```base_admin_controller.rb``` e a necessidade de expandir os testes na ```application_controller.rb```)
+
+Vale lembrar que a [página inicial da wiki](https://github.com/Luke0133/CAMAAR/wiki) contém instruções de uso.
