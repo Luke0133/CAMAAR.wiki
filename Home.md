@@ -34,7 +34,7 @@ Para acessar o CAMAAR, é necessário ter Ruby (versão 3.4.4) e Rails (versão 
 
 Também é possível executar ```cucumber features/nome_do_arquivo.feature``` ou ```rspec spec/features/nome_do_arquivo.rb``` para rodar um arquivo de teste específico.
 
-**OBS.:** Como há testes que dependem da interação com javascript, é necessário ter instalado algum navegador no sistema que está executando os testes cucumber (windows, linux ou wsl, sendo que para a wsl é recomendado instalar google chrome, para evitar problemas de instalação)
+**OBS.:** Como há testes que dependem da interação com javascript, é necessário ter instalado algum navegador no sistema que está executando os testes cucumber (windows, linux ou wsl, sendo que para a wsl é recomendado instalar google chrome, para evitar problemas de instalação). Além disso, é possível que esses testes demorem. No caso de haver erro nos testes de javascript, reinicie os testes ou altere o timeout no arquivo ```env.rb```.
  
 ### Para inicializar a aplicação
 Execute o comando ```rails server``` e acesse o link fornecido ao final da mensagem de resposta. Para interromper a conexão com o servidor, digite Ctrl-C no terminal.
