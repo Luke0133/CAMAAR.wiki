@@ -15,7 +15,7 @@ Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a
 | pergunta.rb                 | N/A   | N/A    | N/A                |
 | pessoa.rb                   | 5.9   | 4.5    |                    |
 | resposta.rb                 | N/A   | N/A    | N/A                |
-| template.rb                 | N/A   | N/A    | N/A                |
+| template.rb                 | N/A   | 10.2   | 10.2               |
 | turma.rb                    | N/A   | N/A    | N/A                |
 
 | Controllers                 | Antes | Depois | Após Feature Bônus |
@@ -52,12 +52,15 @@ Desenvolvido por: Elis Rodrigues
 
 As funcionalidades do login e da definição de senha foram mantidas de acordo com a descrição da Sprint 2. Foram feitas correções nos testes Cucumber e RSpec para integrá-los ao restante dos testes do projeto, e todos os testes agora estão funcionais. Quanto ao ABC Score: o método ```SessionsController#create``` possuia um score de **32.5**, mas após a criação dos métodos auxiliares ```successful_login``` e ```failed_login```, todos os métodos da SessionsController ficaram com o score abaixo de 20; já o método ```PasswordsController#update``` possuia um score de **40.7**, mas após a criação dos métodos auxiliares ```successful_password_update``` e ```failed_password_update```, todos os métodos da PasswordsController ficaram com o score abaixo de 20.
 
-
 ## Criar template do formulário
 Desenvolvido por: Daniel Lincoln
 
+A criação de templates, antes da refatoração, era realizada diretamente na controller ```TemplatesController```, com uma lógica extensa e acoplada. A validação do nome e das perguntas, assim como a verificação de opções em perguntas de múltipla escolha, eram feitas manualmente dentro do método ```create```, o que tornava o código mais difícil de manter e testar. Além disso, a lógica de criação das perguntas e opções estava embutida no próprio controller, sem separação de responsabilidades. Com a refatoração, a criação dos templates passou a ser responsabilidade da classe ```TemplateForm```, um form object que encapsula as validações e a lógica de persistência dos dados. Isso reduziu significativamente a complexidade da controller (```TemplatesController#create```), que passou de um ABC Score por método de **49.3** para **8.1**, além de facilitar a reutilização da lógica no método ```update```.
+
 ## Edição e deleção de templates
 Desenvolvido por: Daniel Lincoln
+
+A edição de templates também apresentava uma lógica bastante acoplada na controller, especialmente no método ```update```, que repetia boa parte da estrutura do método ```create```. Antes da refatoração, tanto a reconstrução das perguntas quanto a atualização do nome e das associações com ```LigacaoPergunta``` e ```Opcao``` estavam todas dentro do controller, tornando o método longo e propenso a erros. Com a introdução do ```TemplateForm```, essa lógica foi movida para uma camada intermediária, centralizando as regras de negócio e reduzindo a duplicação. O método ```destroy```, por sua vez, já possuía uma estrutura simples, mas foi ajustado para utilizar a mesma lógica de busca do método ```edit```, por meio de um ```before_action``` com a flag ```is_delete```. Além disso, um único método foi adicionado à model ```Template```, ficando responsável por remover a ```LigacaoPergunta``` caso ela não esteja mais associada a nenhum template ou formulário, garantindo a integridade e limpeza dos dados após a exclusão de um template; isso fez com que essa model chegasse à complexidade final de **10.2**. Ao final, a complexidade por método da controller foi reduzida de **49.3** para **8.1**, e a cobertura de testes RSpec atingiu **100%**, garantindo maior confiabilidade e manutenibilidade ao sistema.
 
 ## Visualização dos templates criados; Criar formulário de avaliação
 Desenvolvido por: Isabela Souza
@@ -76,8 +79,10 @@ Essas features envolvem a parte do usuário (seja aluno, seja professor), que po
 
 Após isso, foi-se feita a [refatoração quanto à cobertura dos testes](https://github.com/Luke0133/CAMAAR/wiki/Sprint-3#refatora%C3%A7%C3%A3o-de-cobertura-dos-testes-rspec) que, no caso dessa feature, já continham a cobertura de 100% depois da refatoração ABC, então nenhum teste quanto a essa feature foi alterado.
 
-## Gerar relatório do administrador; Visualização de resultados dos formulários
+## Gerar relatório do administrador; Visualização de resultados dos formulários; Filtro de resultados por professor quanfo admin professor está logado
 Desenvolvido por: Daniel Lincoln
+
+Após a implementação correta das features de visualização de resultados e geração de relatórios, foi constatada que a complexidade da controladora era de **7.7** por método, tornando assim a refatoração desnecessária. Um método para geração de arquivo csv, presente na model ```formulario.rb```, possuía complexidade de **17**, o que não tornava obrigatória sua refatoração; mas dividindo sua lógica em arquivos adicionais ```formulario_csv_exporter.rb``` e ```resposta_csv_presenter.rb```, a complexidade final por método foi reduzida para **2.2**, **6.5** e **2.6**, respectivamente. A implementação da feature de filtro de resultados para um professor que seja admin se deu por meio de um botão criado na view, fazendo uso de javascript, o que não acrescentou complexidade na controller ou em qualquer model.
 
 ## Sistema de redefinição de senha
 Desenvolvido por: Elis Rodrigues
