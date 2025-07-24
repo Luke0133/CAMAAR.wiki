@@ -25,12 +25,12 @@ Após tornar os testes funcionais, a equipe usou a gema rubycritic para testar a
 | formularios_controller.rb   | 23.5  | 5.7    |                    |
 | gerenciamento_controller.rb | 18.7  | 7.4    |                    |
 | home_controller.rb          | 25.2  | 18.3   |                    |
-| importador_sigaa.rb         | 26.3  | 9      |                    |
+| importador_sigaa.rb         | 26.3  | 10     |                    |
 | passwords_controller.rb     | 24.9  | 9.6    |                    |
 | resultados_controller.rb    | 7.7   | 7.6    |                    |
 | sessions_controller.rb      | 11    | 7      |                    |
 | templates_controller.rb     | 49.3  | 8.1    |                    |
-| template_form.rb           | N/A   | 8.7    |                    |
+| template_form.rb            | N/A   | 8.7    |                    |
 
 
 ## Importar dados do SIGAA; Atualizar base de dados com os dados do SIGAA
