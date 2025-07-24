@@ -79,7 +79,7 @@ Essas features envolvem a parte do usuário (seja aluno, seja professor), que po
 
 Após isso, foi-se feita a [refatoração quanto à cobertura dos testes](https://github.com/Luke0133/CAMAAR/wiki/Sprint-3#refatora%C3%A7%C3%A3o-de-cobertura-dos-testes-rspec) que, no caso dessa feature, já continham a cobertura de 100% depois da refatoração ABC, então nenhum teste quanto a essa feature foi alterado.
 
-## Gerar relatório do administrador; Visualização de resultados dos formulários; Filtro de resultados por professor quanfo admin professor está logado
+## Gerar relatório do administrador; Visualização de resultados dos formulários; Filtro de resultados por professor quando um admin professor está logado
 Desenvolvido por: Daniel Lincoln
 
 Após a implementação correta das features de visualização de resultados e geração de relatórios, foi constatada que a complexidade da controladora era de **7.7** por método, tornando assim a refatoração desnecessária. Um método para geração de arquivo csv, presente na model ```formulario.rb```, possuía complexidade de **17**, o que não tornava obrigatória sua refatoração; mas dividindo sua lógica em arquivos adicionais ```formulario_csv_exporter.rb``` e ```resposta_csv_presenter.rb```, a complexidade final por método foi reduzida para **2.2**, **6.5** e **2.6**, respectivamente. A implementação da feature de filtro de resultados para um professor que seja admin se deu por meio de um botão criado na view, fazendo uso de javascript, o que não acrescentou complexidade na controller ou em qualquer model.
